@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;700&family=ZCOOL+KuaiLe&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "ZCOOL KuaiLe", cursive;
+  
+  --color-eggy-pink: #ff7eb9;
+  --color-eggy-yellow: #ffde59;
+  --color-eggy-blue: #5ce1e6;
+  --color-eggy-purple: #7f66ff;
+}
+
+body {
+  @apply bg-[#ff7eb9] text-white overflow-hidden;
+  font-family: var(--font-sans);
+  background: linear-gradient(135deg, #ff7eb9 0%, #7f66ff 100%);
+}
+
+.game-container {
+  @apply relative w-full h-screen flex flex-col items-center justify-center;
+}
+
+canvas {
+  @apply cursor-crosshair touch-none rounded-3xl shadow-2xl;
+  border: 8px solid rgba(255, 255, 255, 0.3);
+}
+
+.hud-text {
+  font-family: var(--font-mono);
+  @apply font-bold;
+}
+
+.title-text {
+  font-family: var(--font-display);
+  @apply drop-shadow-[0_4px_0_rgba(0,0,0,0.2)];
+}
+
+.eggy-card {
+  @apply bg-white/90 backdrop-blur-md rounded-[3rem] border-8 border-[#ffde59] shadow-[0_12px_0_rgba(0,0,0,0.1)];
+}
+
+.eggy-button {
+  @apply bg-[#ffde59] hover:bg-[#ffed4a] text-[#7f66ff] font-black rounded-full shadow-[0_6px_0_#d4b800] active:shadow-none active:translate-y-[6px] transition-all;
+}
